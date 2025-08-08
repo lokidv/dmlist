@@ -1,0 +1,7 @@
+# خطوط با # کامنت‌اند
+amd.com
+*.amd.com
+docker.io
+*.docker.io
+ghcr.io
+*.ghcr.io
